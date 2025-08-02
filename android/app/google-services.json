@@ -1,0 +1,115 @@
+{
+  "project_info": {
+    "project_number": "1049496760089",
+    "firebase_url": "https://food-f88e3-default-rtdb.firebaseio.com",
+    "project_id": "food-f88e3",
+    "storage_bucket": "food-f88e3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049496760089:android:1d195cf9106687f3261f88",
+        "android_client_info": {
+          "package_name": "com.prod.foodex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049496760089-4lkr6f7qgpipprtke78vnn4mp87d5lte.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.prod.foodex",
+            "certificate_hash": "4b8fcc776d3c5a5eac5cea2169ef746c2c4cfd2c"
+          }
+        },
+        {
+          "client_id": "1049496760089-r47jmg0ida71pi9r7d4aiknsgpe0ca6d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.prod.foodex",
+            "certificate_hash": "bd73cc2124a2b162fa5e3835b4b3442727e7bc12"
+          }
+        },
+        {
+          "client_id": "1049496760089-412k9umpuhgjmqp8f4cd1t0m57vd5abc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7QPxNdjBVXiJcVbY0_NeX2WeK7_yCA6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049496760089-412k9umpuhgjmqp8f4cd1t0m57vd5abc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1049496760089-0h3afiu15uonmlhrrjisj0o03leop2kk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.foodexIndia"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049496760089:android:e1eb68d49748202f261f88",
+        "android_client_info": {
+          "package_name": "com.prod.foodex_shop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1049496760089-0iak2i49bfp6fm9r8r6bf5evprk1ncg8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.prod.foodex_shop",
+            "certificate_hash": "74d85a15717931d9ad7bf696e3d47ef2ba13e081"
+          }
+        },
+        {
+          "client_id": "1049496760089-a6jpe9b9ues1gv52vpvreh5sd402nmsd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.prod.foodex_shop",
+            "certificate_hash": "0aeb4deb05e70e246617da50749d706bab69e9d6"
+          }
+        },
+        {
+          "client_id": "1049496760089-412k9umpuhgjmqp8f4cd1t0m57vd5abc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7QPxNdjBVXiJcVbY0_NeX2WeK7_yCA6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1049496760089-412k9umpuhgjmqp8f4cd1t0m57vd5abc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1049496760089-0h3afiu15uonmlhrrjisj0o03leop2kk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.foodexIndia"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
